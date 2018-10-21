@@ -7,6 +7,9 @@
 
 ### Clone a Copy of Your Fork
 
+- Next you need to clone your fork so you have a place to make your changes. 
+- [how to clone](https://help.github.com/articles/cloning-a-repository/)
+
 ### Create a Branch in Your Repo Clone
 
 - Make a new branch
@@ -25,3 +28,8 @@ git add my_sweet_image.png
 git commit -m "saving my changes to my branch"
 git push origin my_awesome_recipe
 ```
+
+## Create a Pull Request
+ - Now when you navigate to the github page for the repository you will see a new button to create your pull request. 
+
+![create PR](https://github-images.s3.amazonaws.com/help/pull_requests/recently_pushed_branch.png)
