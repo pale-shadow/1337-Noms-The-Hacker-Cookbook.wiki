@@ -30,7 +30,11 @@ git push origin my_awesome_recipe
 ```
 
 ## Create a Pull Request
- - Now when you navigate to the github page for the repository you will see a new button to create your pull request. 
+- Now when you navigate to the github page for the repository you will see a new button to create your pull request. 
 - Click the green "Compare and pull request" button
+- Once your PR is created: 
+   - The PR is scanned for errors
+   - An admin will review it and either recommend changes or merge it. 
 
 ![create PR](https://github-images.s3.amazonaws.com/help/pull_requests/recently_pushed_branch.png)
+
